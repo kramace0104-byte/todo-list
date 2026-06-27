@@ -23,7 +23,7 @@
 
         button{
             padding: 10px 20px;
-            background: #0d6efd;
+            background: #3a31ea;
             color: white;
             border: none;
             cursor: pointer;

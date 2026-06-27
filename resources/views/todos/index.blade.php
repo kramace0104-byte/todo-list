@@ -22,7 +22,7 @@
             background:#fff;
             padding:30px;
             border-radius:10px;
-            box-shadow:0 0 10px rgba(0,0,0,.15);
+            box-shadow:0 0 10px rgba(238, 239, 197, 0.15);
         }
 
         h1{
@@ -40,7 +40,7 @@
         input[type=text]{
             flex:1;
             padding:12px;
-            border:1px solid #ccc;
+            border:1px solid #5dcdec;
             border-radius:5px;
             font-size:16px;
         }
@@ -71,7 +71,7 @@
 
         table td{
             padding:12px;
-            border-bottom:1px solid #ddd;
+            border-bottom:1px solid #65de83;
             text-align:center;
         }
 
@@ -156,7 +156,7 @@
 
 @else
 
-<span class="pending">Pending</span>
+<span class="pending">Processing</span>
 
 @endif
 
